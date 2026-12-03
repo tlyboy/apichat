@@ -3,8 +3,8 @@
 🤖 A modern API client built with Tauri
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.png">
-  <img alt="ApiChat banner" src="img/banner-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.webp">
+  <img alt="ApiChat banner" src="img/banner-light.webp">
 </picture>
 
 - 🚀 Built with Tauri 2.0 + React 19 for excellent performance

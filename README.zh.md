@@ -3,8 +3,8 @@
 🤖 基于 Tauri 构建的现代 API 客户端
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark-zh.png">
-  <img alt="ApiChat banner" src="img/banner-light-zh.png">
+  <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark-zh.webp">
+  <img alt="ApiChat banner" src="img/banner-light-zh.webp">
 </picture>
 
 - 🚀 基于 Tauri 2.0 + React 19，性能优异
